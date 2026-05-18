@@ -1,0 +1,9 @@
+{
+  "platforms": [
+    "suning"
+  ],
+  "search_keyword": "WiFi6路由器",
+  "max_pages": 3,
+  "max_reviews_per_product": 5,
+  "output_dir": "data"
+}
